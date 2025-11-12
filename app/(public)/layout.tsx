@@ -1,18 +1,18 @@
-import Footer from "@/components/section/Footer";
-
-import Header from "@/components/section/Header";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { ReactNode } from "react";
 
-function PublicLayout({ children }: { children: ReactNode }) {
+function Layout({ children }: { children: ReactNode }) {
   return (
     <div>
-      <Header />
-
-      {children}
-
-      <Footer />
+      <div className="flex justify-center">
+        <Button>
+          <Link href="/">Home</Link>
+        </Button>
+      </div>
+      <div>{children}</div>
     </div>
   );
 }
 
-export default PublicLayout;
+export default Layout;
