@@ -5,7 +5,7 @@ import { ReactNode } from "react";
 function Layout({ children }: { children: ReactNode }) {
   return (
     <div>
-      <div className="flex justify-center">
+      <div className="flex justify-center mt-6">
         <Button>
           <Link href="/">Home</Link>
         </Button>
